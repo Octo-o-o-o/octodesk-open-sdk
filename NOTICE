@@ -1,0 +1,12 @@
+OctoDesk Open SDK (@octodesk/open-sdk)
+Copyright 2026 OctoDesk Contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Governance & Boundary Notice:
+- This package is staged privately in-repo (`private: true`, zero external
+  runtime dependencies) and contains ONLY thin typed HTTP/OpenAPI/MCP/AgentSkills
+  adapters, generic public examples, and sanitized synthetic evaluation samples.
+- No proprietary core runtime, customer documents, enterprise policies, secrets,
+  or main-repository commit history are included in this package.
+- Public repository publication requires explicit Owner authorization.

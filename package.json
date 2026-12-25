@@ -1,0 +1,24 @@
+{
+  "name": "@octodesk/open-sdk",
+  "version": "0.1.0",
+  "description": "Official zero-dependency typed client, OpenAPI/MCP/AgentSkills adapters, and sanitized public examples for OctoDesk (Apache-2.0).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./client": "./src/client.ts",
+    "./adapters/openapi": "./src/adapters/openapi.ts",
+    "./adapters/mcp": "./src/adapters/mcp.ts",
+    "./adapters/agent-skills": "./src/adapters/agentSkills.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Octo-o-o-o/octodesk-open-sdk.git"
+  },
+  "homepage": "https://github.com/Octo-o-o-o/octodesk-open-sdk#readme"
+}

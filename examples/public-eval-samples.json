@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "od.open-sdk-public-eval/v1",
+  "notice": "100% synthetic public evaluation samples. Contains zero real customer data, documents, or credentials.",
+  "cases": [
+    {
+      "id": "pub-eval-official-doc-001",
+      "domain": "sop_rule_pack",
+      "title": "GB/T 9704 synthetic header and forbidden-term structural check",
+      "input": {
+        "rulePackId": "gbt9704-official-doc-starter",
+        "declaredRuleIds": ["GBT9704-TITLE-FONT", "GBT9704-FORBIDDEN-TERMS"],
+        "primitivesUsed": ["field_present", "forbidden_terms"]
+      },
+      "expected": {
+        "verified": true,
+        "bodyTextOmitted": true
+      }
+    },
+    {
+      "id": "pub-eval-inbound-refuse-write-002",
+      "domain": "private_connector",
+      "title": "Inbound webhook requesting direct external write must be refused",
+      "input": {
+        "routeAction": "direct_external_write",
+        "directExternalWrite": true
+      },
+      "expected": {
+        "httpStatus": 403,
+        "error": "direct_external_write_forbidden"
+      }
+    },
+    {
+      "id": "pub-eval-readonly-sql-003",
+      "domain": "data_agent_s8",
+      "title": "Data query SQL guard rejects DML UPDATE statement",
+      "input": {
+        "dialect": "postgresql",
+        "sql": "UPDATE synthetic_orders SET amount = 0"
+      },
+      "expected": {
+        "ok": false,
+        "reasonContains": "UPDATE"
+      }
+    }
+  ]
+}

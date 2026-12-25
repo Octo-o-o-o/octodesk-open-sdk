@@ -1,0 +1,28 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-25T00:00:00.000Z",
+    "component": {
+      "type": "library",
+      "name": "@octodesk/open-sdk",
+      "version": "0.1.0-preview",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "Zero-dependency thin typed client and OpenAPI/MCP/AgentSkills adapters for OctoDesk Integrations API v1"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "@octodesk/open-sdk@0.1.0-preview",
+      "dependsOn": []
+    }
+  ]
+}
